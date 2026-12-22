@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments (Linux / macOS / Windows)
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Local model weights (download separately; see models/README.md)
+models/*.task
+models/*.pt
+models/*.pth
+models/*.onnx
+!models/README.md
+
+# Local database & exports (runtime user data)
+database/*.db
+database/*.db-journal
+database/*.db-shm
+database/*.db-wal
+database/*.sqlite
+database/*.sqlite3
+exports/
+
+# Logs
+logs/
+*.log
+
+# Recordings / captured media (should not be committed)
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wav
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*
